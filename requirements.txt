@@ -1,0 +1,10 @@
+scikit-learn
+streamlit
+shap
+pandas
+joblib
+matplotlib
+catboost
+scikit-learn
+https://esrdpredictionapp-fuwhfpmgbgvm2mb6cadzum.streamlit.app/
+https://esrdpredictionapp2-5cg3rbrdwqk9dy3kwntpxy.streamlit.app/
